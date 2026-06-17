@@ -328,7 +328,7 @@ function render(){
   slides.forEach(s=>s.classList.remove('active'));
   const s=slides[idx];s.classList.add('active');
   if(!s.querySelector('.pnum')){const p=document.createElement('div');p.className='pnum';p.textContent=String(s.dataset.n).padStart(2,'0')+' / '+PLANNED;s.appendChild(p);}
-  const c=document.getElementById('cnt');if(c)c.textContent='Slide '+s.dataset.n+'   ·   '+(idx+1)+' of '+slides.length+' built';
+  const c=document.getElementById('cnt');if(c)c.textContent='Slide '+s.dataset.n+'  /  '+PLANNED;
 }
 if(allMode){
   document.documentElement.style.height='auto';document.body.style.height='auto';document.body.style.overflow='visible';document.body.style.background='#000';
